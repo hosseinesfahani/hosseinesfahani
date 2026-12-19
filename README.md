@@ -20,10 +20,10 @@
 I am a passionate developer and cybersecurity enthusiast who loves **learning** 📚 and **building impactful solutions** 🛠️.  
 Constantly exploring new technologies 🚀 and embracing challenging projects 💡 to grow and innovate.
 
-### 🚀 About Me
+<!-- ### 🚀 About Me
 - 🔭 I’m currently working on: **PFMS** – a personal finance management web app
 - 🌱 I’m currently learning: Splunk
-- 💬 Ask me about: Cyber Security
+- 💬 Ask me about: Cyber Security -->
 
 ### 🛠️ Languages & Tools
 <!-- 
